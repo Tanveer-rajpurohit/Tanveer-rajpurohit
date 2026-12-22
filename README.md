@@ -1,4 +1,4 @@
-<a href="https://low-sun-game.vercel.app/"><img src="./assets/low-sun-header.svg" alt="Tanveer Singh · Software Engineer — Play Low Sun" width="100%"></a>
+<h1><a href="https://low-sun-game.vercel.app/"><img src="./assets/low-sun-03.webp" alt="Tanveer Singh · Software Engineer — Play Low Sun" width="100%"></a></h1>
 
 <a href="https://tanveer-singh.vercel.app/"><img src="./assets/theme-portfolio.svg" height="40" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/tanveer-singg"><img src="./assets/theme-linkedin.svg" height="40" alt="LinkedIn"></a> <a href="mailto:tanveersingg.dev@gmail.com"><img src="./assets/theme-email.svg" height="40" alt="Email"></a> &nbsp; [Play Low Sun ↗](https://low-sun-game.vercel.app/)
 
@@ -14,25 +14,58 @@ Outside work, I wrote an interpreter for a language that uses internet slang and
 
 ## Featured projects
 
-<a href="https://github.com/Tanveer-rajpurohit/MerchantAgnet"><img align="left" width="112" src="./assets/merchant-shop.webp" alt="MerchantAgent kirana shop"></a>
+<a href="https://github.com/Tanveer-rajpurohit/MerchantAgnet"><img align="left" src="./assets/project-merchantagent.svg" width="132" alt="MerchantAgent"></a>
 
-**[MerchantAgent](https://github.com/Tanveer-rajpurohit/MerchantAgnet)** helps shopkeepers turn customer chats into payment requests, inventory updates and replies. Shopkeepers review each campaign before it goes out.
-
-Python, FastAPI, Next.js, PostgreSQL, Redis · [Case study](https://tanveer-singh.vercel.app/work/merchantagent) · [Watch demo](https://youtu.be/6RGDx1qXZak)
+**[MerchantAgent ↗](https://github.com/Tanveer-rajpurohit/MerchantAgnet)**<br>
+Turns shop chats into payment requests, stock updates and replies. The merchant approves each campaign before it goes out.<br>
+<sub>Python · FastAPI · Next.js · PostgreSQL · Redis</sub><br>
+[Case study](https://tanveer-singh.vercel.app/work/merchantagent) · [Demo](https://youtu.be/6RGDx1qXZak)
 
 <br clear="left">
 
-**[BrainRot Lang](https://github.com/Tanveer-rajpurohit/brainrot-lang)** is an interpreted language with internet slang for keywords. I wrote the lexer, parser, interpreter and command line tool, plus a VS Code extension.<br>
-Go. [Case study](https://tanveer-singh.vercel.app/work/brainrot-lang), [docs](https://brainrot-lang-web.vercel.app/) · [My intro in BrainRot](./profile.brt)
+---
 
-**[Airix](https://github.com/Tanveer-rajpurohit/airix)** is a browser-based 3D aircraft editor. You can generate an aircraft model with AI and edit it in the same workspace. Built with a team.<br>
-Go, gRPC, Three.js · [Case study](https://tanveer-singh.vercel.app/work/airix) · [Watch demo](https://youtu.be/OMc1qfiW-vU)
+<a href="https://github.com/Tanveer-rajpurohit/brainrot-lang"><img align="left" src="./assets/project-brainrot.svg" width="132" alt="BrainRot Lang"></a>
 
-**[CoNestify](https://github.com/Tanveer-rajpurohit/CoNestify)** is a team workspace with channels, direct messages, documents, tasks and audio/video calls.<br>
-Next.js, TypeScript, Socket.IO, mediasoup, PostgreSQL. [Case study](https://tanveer-singh.vercel.app/work/conestify)
+**[BrainRot Lang ↗](https://github.com/Tanveer-rajpurohit/brainrot-lang)**<br>
+An interpreted language with internet slang for keywords. I wrote the lexer, parser, interpreter, CLI and VS Code extension.<br>
+<sub>Go</sub><br>
+[Case study](https://tanveer-singh.vercel.app/work/brainrot-lang) · [Docs](https://brainrot-lang-web.vercel.app/) · [Sample program](./profile.brt)
 
-**[Blanket Run](https://github.com/Tanveer-rajpurohit/blanket-run)** matches donated blankets with the Delhi night shelters that need them. If two drivers tap the same delivery at once, only one gets it. Built with a teammate for Winter Hacks 2026.<br>
-TypeScript, Next.js, AWS Lambda, DynamoDB. [Live site](https://main.d2de9amcr7fd7b.amplifyapp.com)
+<br clear="left">
+
+---
+
+<a href="https://github.com/Tanveer-rajpurohit/airix"><img align="left" src="./assets/project-airix.svg" width="132" alt="Airix"></a>
+
+**[Airix ↗](https://github.com/Tanveer-rajpurohit/airix)**<br>
+A browser-based 3D aircraft editor with AI model generation. Built with a team.<br>
+<sub>Go · gRPC · Three.js</sub><br>
+[Case study](https://tanveer-singh.vercel.app/work/airix) · [Demo](https://youtu.be/OMc1qfiW-vU)
+
+<br clear="left">
+
+---
+
+<a href="https://github.com/Tanveer-rajpurohit/CoNestify"><img align="left" src="./assets/project-conestify.svg" width="132" alt="CoNestify"></a>
+
+**[CoNestify ↗](https://github.com/Tanveer-rajpurohit/CoNestify)**<br>
+A team workspace for chat, shared documents, tasks and audio or video calls.<br>
+<sub>Next.js · TypeScript · Socket.IO · mediasoup · PostgreSQL</sub><br>
+[Case study](https://tanveer-singh.vercel.app/work/conestify)
+
+<br clear="left">
+
+---
+
+<a href="https://github.com/Tanveer-rajpurohit/blanket-run"><img align="left" src="./assets/project-blanket-run.svg" width="132" alt="Blanket Run"></a>
+
+**[Blanket Run ↗](https://github.com/Tanveer-rajpurohit/blanket-run)**<br>
+Matches donated blankets with Delhi night shelters. If two drivers claim a delivery at once, only one gets it. Built with a teammate for Winter Hacks 2026.<br>
+<sub>TypeScript · Next.js · AWS Lambda · DynamoDB</sub><br>
+[Live site](https://main.d2de9amcr7fd7b.amplifyapp.com)
+
+<br clear="left">
 
 ## Latest build: Low Sun
 
@@ -66,4 +99,4 @@ Older work: [Undercover](https://tanveer-singh.vercel.app/work/undercover), [Eas
 
 Also gRPC, WebSockets and WebRTC.
 
-<img src="./assets/autumn-ridge.webp" width="100%" alt="">
+<img src="./assets/low-sun-footer.webp" width="100%" alt="">
