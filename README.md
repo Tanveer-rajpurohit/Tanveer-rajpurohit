@@ -4,11 +4,11 @@
 
 ## About me
 
-I’m Tanveer, a software engineer from India. I work mostly on backends, and I like learning how things work by building them. That’s how I ended up writing an interpreter in Go for a language where you declare a variable with `trust_me_bro`.
+I’m Tanveer, a software engineer from India. I work across the full stack, from designing interfaces to building backend systems and automating deployments.
 
-At **Vitraga Solutions**, I’m working on a question that sounds simple until you have 2,000+ RSS feeds. When ten outlets report the same story, what should readers see? I built the pipeline that groups those reports, ranks the stories and summarises them.
+I’m especially drawn to **creative engineering**. I like figuring out how something should look and feel, then building the software behind it. Two examples are **Airix**, a browser-based 3D aircraft editor I worked on with a team, and **Low Sun**, the flight game in the banner above.
 
-Previously, I built the backend for **LawVriksh**’s AI editor, used by 1,000+ legal professionals. Streaming the results of document analysis and fact checks cut average response time by 65%.
+At **Vitraga Solutions**, I built a pipeline that groups and ranks stories from 2,000+ RSS feeds. At **LawVriksh**, I built the backend for an AI editor used by 1,000+ legal professionals. My DevOps work there included automating releases and rollbacks, cutting deployment time by 80%.
 
 I’m finishing my computer science degree in 2027 and looking for **backend or full-stack roles**.
 
