@@ -1,0 +1,12 @@
+let_him_cook main() {
+    trust_me_bro name = "Tanveer Singh"
+    trust_me_bro stack = "Go, Python, TypeScript"
+    trust_me_bro hiring = fr_fr
+
+    say_my_name("hi, I'm " + name)
+    say_my_name("I build backends in " + stack)
+
+    chat_is_this_real (hiring) {
+        say_my_name("I'm open to work. let's talk")
+    }
+}

@@ -1,44 +1,68 @@
-<div align="center">
-  <img height="200" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExOGU4NmN0dnFiY3hjNXh5eW9yMWN0YmhibGpocGl5Y3g4NXNvamkzbSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/JIX9t2j0ZTN9S/giphy.gif" alt="Animated cat at a keyboard" />
-</div>
+# Tanveer Singh
 
-<h1 align="center">Hey, I'm Tanveer Singh 👋</h1>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/hero-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="./assets/hero-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <img src="./assets/hero-light.svg" alt="A program written in BrainRot Lang. It prints: hi, I'm Tanveer Singh. I build backends in Go, Python, TypeScript. I'm open to work. let's talk" width="100%">
+</picture>
 
-<p align="center"><em>Software Engineer · Backend & Full Stack · Developer Tools · Real-Time Systems</em></p>
+That program is real. It's written in [BrainRot Lang](https://github.com/Tanveer-rajpurohit/brainrot-lang), a programming language I built in Go. [Here's the source](./profile.brt) if you want to run it.
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/tanveer-singg"><img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="LinkedIn" /></a>
-  <a href="https://tanveer-singh.vercel.app/"><img src="https://img.shields.io/static/v1?message=Portfolio&logo=vercel&label=&color=000000&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="Portfolio" /></a>
-  <a href="mailto:tanveersingg.dev@gmail.com"><img src="https://img.shields.io/static/v1?message=Email&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="Email" /></a>
-</div>
+<a href="https://tanveer-singh.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-dark.svg"><img src="./assets/portfolio-light.svg" height="40" alt="Portfolio"></picture></a> <a href="https://www.linkedin.com/in/tanveer-singg"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/linkedin-dark.svg"><img src="./assets/linkedin-light.svg" height="40" alt="LinkedIn"></picture></a> <a href="mailto:tanveersingg.dev@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/email-dark.svg"><img src="./assets/email-light.svg" height="40" alt="Email"></picture></a>
 
-<h2>👨‍💻 About Me</h2>
-<p>I'm a computer science student graduating in 2027. I build backend and full-stack software, from the interface and API to the data and deployment behind them. I have 10 months of internship experience, including work on an AI-assisted legal technology platform used by <strong>1,000+ professionals</strong>.</p>
-<p>At LawVriksh, I worked across React and Next.js interfaces, Node.js APIs, Python workflows, PostgreSQL, Redis and deployment automation. Changes to streaming and retrieval reduced average AI response latency by <strong>65%</strong>; automation using GitHub Actions, Jenkins, Docker and AWS cut deployment cycles by <strong>80%</strong>.</p>
-<p>Outside work, I built <strong>MerchantAgent</strong>, which turns shop conversations into recorded actions with merchant approval for campaigns; <strong>BrainRot Lang</strong>, an interpreted programming language in Go; and <strong>CoNestify</strong>, a team workspace with messaging, shared files and calls. I like projects where the product and the underlying systems both need careful decisions.</p>
-<p>I'm looking for software engineering opportunities, particularly backend and backend-heavy full-stack roles. <a href="https://tanveer-singh.vercel.app/">See the full project case studies</a>.</p>
-<hr />
-<h2>🛠️ Tech Stack</h2>
-<p><img src="https://skillicons.dev/icons?i=go,py,js,ts,cpp,react,nextjs,nodejs,express,django,fastapi,postgres,mongodb,redis,docker,kubernetes,aws,githubactions,git&amp;perline=10" alt="Skill icons for languages, frameworks, databases and infrastructure" /></p>
-<p><strong>Languages:</strong> Go, Python, TypeScript, JavaScript, C++<br />
-<strong>Frontend:</strong> React, Next.js, Three.js, Tailwind CSS<br />
-<strong>Backend:</strong> Node.js, Express, Go, FastAPI, Django, gRPC, WebSockets<br />
-<strong>Data:</strong> PostgreSQL, MongoDB, Redis, Prisma<br />
-<strong>Infrastructure:</strong> Docker, Kubernetes, AWS, GitHub Actions, Jenkins, Argo CD</p>
-<hr />
-<h2>🚀 Featured Projects</h2>
-<table>
-<thead><tr><th>Project</th><th>What it does</th><th>Stack</th><th>Links</th></tr></thead>
-<tbody>
-<tr><td>🛍️ MerchantAgent</td><td>Lets small shops manage payment requests, stock and customer questions through separate AI agents, with merchant approval for campaigns and Razorpay test-mode links.</td><td>Python, FastAPI, Next.js, PostgreSQL, Redis</td><td><a href="https://tanveer-singh.vercel.app/work/merchantagent">Case study</a> &middot; <a href="https://youtu.be/6RGDx1qXZak">Demo</a> &middot; <a href="https://github.com/Tanveer-rajpurohit/MerchantAgnet">Code</a></td></tr>
-<tr><td>🧠 BrainRot Lang</td><td>Interpreted language with a Go lexer, recursive-descent parser, interpreter, CLI, VS Code extension and docs.</td><td>Go, VS Code, GitHub Actions</td><td><a href="https://tanveer-singh.vercel.app/work/brainrot-lang">Case study</a> &middot; <a href="https://brainrot-lang-web.vercel.app/">Docs</a> &middot; <a href="https://github.com/Tanveer-rajpurohit/brainrot-lang">Code</a></td></tr>
-<tr><td>💬 CoNestify</td><td>Brings channels, direct messages, documents, tasks and audio/video calls into a team workspace.</td><td>Next.js, TypeScript, Socket.IO, mediasoup, PostgreSQL</td><td><a href="https://tanveer-singh.vercel.app/work/conestify">Case study</a> &middot; <a href="https://github.com/Tanveer-rajpurohit/CoNestify">Code</a></td></tr>
-<tr><td>✈️ Airix</td><td>Combines a browser 3D aircraft editor with AI-assisted model generation and Go services.</td><td>Go, gRPC, Next.js, Three.js, AWS S3</td><td><a href="https://tanveer-singh.vercel.app/work/airix">Case study</a> &middot; <a href="https://youtu.be/OMc1qfiW-vU">Demo</a> &middot; <a href="https://github.com/Tanveer-rajpurohit/airix">Code</a></td></tr>
-<tr><td>⚙️ TaskFlow</td><td>Separates a Node.js API and Python workers around a Redis queue with a local Kubernetes deployment.</td><td>Node.js, Python, Redis, MongoDB, Kubernetes</td><td><a href="https://tanveer-singh.vercel.app/work/taskflow">Case study</a> &middot; <a href="https://github.com/Tanveer-rajpurohit/taskflow-infra">Code</a></td></tr>
-<tr><td>📄 TaxCopilot</td><td>Team-built tax notice drafting prototype with document extraction, legal-text retrieval and an editable draft for professional review.</td><td>FastAPI, AWS, Next.js, PostgreSQL</td><td><a href="https://tanveer-singh.vercel.app/work/taxcopilot">Case study</a> &middot; <a href="https://www.youtube.com/watch?v=bVA04cRus-o">Demo</a> &middot; <a href="https://github.com/orgs/TaxCopilot/repositories">Team code</a></td></tr>
-</tbody>
-</table>
-<p>More work: <a href="https://tanveer-singh.vercel.app/work/undercover">Undercover</a> &middot; <a href="https://tanveer-singh.vercel.app/work/easy-draw">EasyDraw</a> &middot; <a href="https://tanveer-singh.vercel.app/work/codex">CODEX</a></p>
-<hr />
-<h2>📊 GitHub Stats</h2>
-<div align="center"><img src="https://streak-stats.demolab.com?user=Tanveer-rajpurohit&amp;theme=tokyonight&amp;hide_border=true&amp;border_radius=5" height="180" alt="GitHub contribution streak" /></div>
+## About me
+
+I'm a computer science student graduating in 2027, looking for backend or backend-heavy full-stack roles.
+
+- **Now, Vitraga Solutions:** building a news pipeline that groups and summarises stories from 2,000+ RSS feeds, using Python, FastAPI and Kafka.
+- **Before that, LawVriksh:** worked on an AI legal document editor used by 1,000+ professionals. I cut average AI response time by 65% and deployment time by 80%.
+
+## Start with these
+
+**[MerchantAgent](https://github.com/Tanveer-rajpurohit/MerchantAgnet)** turns a small shop's conversations into payment requests, stock updates and customer replies. Campaigns wait for the merchant to approve them.<br>
+Python, FastAPI, Next.js, PostgreSQL, Redis. [Case study](https://tanveer-singh.vercel.app/work/merchantagent), [demo video](https://youtu.be/6RGDx1qXZak)
+
+**[BrainRot Lang](https://github.com/Tanveer-rajpurohit/brainrot-lang)** is an interpreted language with internet slang for keywords. I wrote the lexer, parser, interpreter and command line tool, plus a VS Code extension.<br>
+Go. [Case study](https://tanveer-singh.vercel.app/work/brainrot-lang), [docs](https://brainrot-lang-web.vercel.app/)
+
+**[Blanket Run](https://github.com/Tanveer-rajpurohit/blanket-run)** matches donated blankets with the Delhi night shelters that need them. If two drivers tap the same delivery at once, only one gets it. Built with a teammate for Winter Hacks 2026.<br>
+TypeScript, Next.js, AWS Lambda, DynamoDB. [Live site](https://main.d2de9amcr7fd7b.amplifyapp.com)
+
+**[CoNestify](https://github.com/Tanveer-rajpurohit/CoNestify)** is a team workspace with channels, direct messages, documents, tasks and audio/video calls.<br>
+Next.js, TypeScript, Socket.IO, mediasoup, PostgreSQL. [Case study](https://tanveer-singh.vercel.app/work/conestify)
+
+## Latest build: Low Sun
+
+<a href="https://low-sun-game.vercel.app/"><img src="./assets/low-sun.jpg" width="100%" alt="Low Sun: a jet shooting down an enemy over painted autumn hills at sunset"></a>
+
+A jet game set inside oil paintings. [Play it in your browser](https://low-sun-game.vercel.app/) or [read the code](https://github.com/Tanveer-rajpurohit/low-sun). Made with Three.js and Claude Code.
+
+## More projects
+
+| Project | What it does | Built with |
+|---|---|---|
+| [Agent Skill](https://github.com/Tanveer-rajpurohit/agent-skill) | Sets up Claude Code, Codex and Antigravity with the same prompts, skills and tools from one script | Python |
+| [Celium Music](https://github.com/Tanveer-rajpurohit/Celium-music) | Music player for Android and desktop, no account needed | Kotlin, Compose Multiplatform |
+| [Veritas Agent](https://github.com/Tanveer-rajpurohit/veritas-agent) | Helps Indian lawyers draft a brief and check each claim against the evidence. Team project, in progress | FastAPI, Next.js, PostgreSQL |
+| [Reclaim](https://github.com/Tanveer-rajpurohit/Reclaim) | Passes on reusable materials left over from events. Team project | Next.js, Node.js, PostgreSQL, Redis |
+| [ORCA](https://github.com/Tanveer-rajpurohit/ORCA-Ocean-Reasoning-and-Collaborative-Agents) | Tells coastal fishermen, in their own language, whether it's safe to go out. For Smart India Hackathon 2026 | Next.js, Node.js, MapLibre |
+| [Job Scraper MCP](https://github.com/Tanveer-rajpurohit/Job-Scraper-MCP-Server) | Collects job posts from five sites so an AI assistant can search them | Python |
+| [Gleam UI](https://github.com/Tanveer-rajpurohit/gleam-ui) | Animated and 3D React components | React, GSAP, Three.js |
+| [Airix](https://github.com/Tanveer-rajpurohit/airix) | 3D aircraft editor in the browser with AI model generation. Team project. [Case study](https://tanveer-singh.vercel.app/work/airix), [demo](https://youtu.be/OMc1qfiW-vU) | Go, gRPC, Three.js |
+| [TaskFlow](https://github.com/Tanveer-rajpurohit/taskflow-infra) | Job queue with a Node.js API and Python workers on Kubernetes. [Case study](https://tanveer-singh.vercel.app/work/taskflow) | Node.js, Python, Redis |
+| [TaxCopilot](https://github.com/orgs/TaxCopilot/repositories) | Turns a scanned tax notice into a draft reply. Team project. [Case study](https://tanveer-singh.vercel.app/work/taxcopilot), [demo](https://www.youtube.com/watch?v=bVA04cRus-o) | FastAPI, AWS, Next.js |
+| [VQE for H2](https://github.com/Tanveer-rajpurohit/vqe-h2-project) | Finds the lowest energy of a hydrogen molecule on a simulated quantum computer | Python |
+
+Older work: [Undercover](https://tanveer-singh.vercel.app/work/undercover), [EasyDraw](https://tanveer-singh.vercel.app/work/easy-draw), [CODEX](https://tanveer-singh.vercel.app/work/codex)
+
+## What I work with
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/stack-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="./assets/stack-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+  <img src="./assets/stack-light.svg" alt="Languages: Go, Python, TypeScript, JavaScript, C++. Backend: Node.js, Express, FastAPI, Django. Data: PostgreSQL, MongoDB, Redis, Kafka, Prisma. Frontend: React, Next.js, Three.js, Tailwind CSS. Infrastructure: Docker, Kubernetes, AWS, GitHub Actions, Jenkins, Argo CD">
+</picture>
+
+Also gRPC, WebSockets and WebRTC.
