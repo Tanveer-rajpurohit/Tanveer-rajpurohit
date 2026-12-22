@@ -4,7 +4,7 @@
 
 ## About me
 
-I’m Tanveer, a software engineer from Gujarat, India. I work mostly on backends, and I like learning how things work by building them. That’s how I ended up writing an interpreter in Go for a language where you declare a variable with `trust_me_bro`.
+I’m Tanveer, a software engineer from India. I work mostly on backends, and I like learning how things work by building them. That’s how I ended up writing an interpreter in Go for a language where you declare a variable with `trust_me_bro`.
 
 At **Vitraga Solutions**, I’m working on a question that sounds simple until you have 2,000+ RSS feeds. When ten outlets report the same story, what should readers see? I built the pipeline that groups those reports, ranks the stories and summarises them.
 
