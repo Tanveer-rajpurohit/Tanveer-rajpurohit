@@ -7,7 +7,7 @@
   <img src="./assets/hero-light.svg" alt="A program written in BrainRot Lang. It prints: hi, I'm Tanveer Singh. I build backends in Go, Python, TypeScript. I'm open to work. let's talk" width="100%">
 </picture>
 
-That program is real. It's written in [BrainRot Lang](https://github.com/Tanveer-rajpurohit/brainrot-lang), a programming language I built in Go. [Here's the source](./profile.brt) if you want to run it.
+I wrote this intro in [BrainRot Lang](https://github.com/Tanveer-rajpurohit/brainrot-lang), a language I built in Go. You can run [profile.brt](./profile.brt) to see the output.
 
 <a href="https://tanveer-singh.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-dark.svg"><img src="./assets/portfolio-light.svg" height="40" alt="Portfolio"></picture></a> <a href="https://www.linkedin.com/in/tanveer-singg"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/linkedin-dark.svg"><img src="./assets/linkedin-light.svg" height="40" alt="LinkedIn"></picture></a> <a href="mailto:tanveersingg.dev@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/email-dark.svg"><img src="./assets/email-light.svg" height="40" alt="Email"></picture></a>
 
@@ -18,7 +18,7 @@ I'm a computer science student graduating in 2027, looking for backend or backen
 - **Now, Vitraga Solutions:** building a news pipeline that groups and summarises stories from 2,000+ RSS feeds, using Python, FastAPI and Kafka.
 - **Before that, LawVriksh:** worked on an AI legal document editor used by 1,000+ professionals. I cut average AI response time by 65% and deployment time by 80%.
 
-## Start with these
+## Featured projects
 
 **[MerchantAgent](https://github.com/Tanveer-rajpurohit/MerchantAgnet)** turns a small shop's conversations into payment requests, stock updates and customer replies. Campaigns wait for the merchant to approve them.<br>
 Python, FastAPI, Next.js, PostgreSQL, Redis. [Case study](https://tanveer-singh.vercel.app/work/merchantagent), [demo video](https://youtu.be/6RGDx1qXZak)
@@ -56,7 +56,7 @@ A jet game set inside oil paintings. [Play it in your browser](https://low-sun-g
 
 Older work: [Undercover](https://tanveer-singh.vercel.app/work/undercover), [EasyDraw](https://tanveer-singh.vercel.app/work/easy-draw), [CODEX](https://tanveer-singh.vercel.app/work/codex)
 
-## What I work with
+## Tech stack
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/stack-mobile-dark.svg">
