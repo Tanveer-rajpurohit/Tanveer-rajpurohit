@@ -1,16 +1,16 @@
-<h1><a href="https://low-sun-game.vercel.app/"><img src="./assets/low-sun-panorama.webp" alt="Tanveer Singh · Software Engineer — Play Low Sun" width="100%"></a></h1>
+<h1><a href="https://low-sun-game.vercel.app/"><img src="./assets/low-sun-rounded.webp" alt="Tanveer Singh · Software Engineer — Play Low Sun" width="100%"></a></h1>
 
 <a href="https://low-sun-game.vercel.app/"><img align="right" src="./assets/play-sun.svg" alt="Play Low Sun"></a> <a href="https://tanveer-singh.vercel.app/"><picture><source media="(max-width: 650px)" srcset="./assets/mini-portfolio.svg"><img src="./assets/theme-portfolio.svg" alt="Portfolio"></picture></a> <a href="https://www.linkedin.com/in/tanveer-singg"><picture><source media="(max-width: 650px)" srcset="./assets/mini-linkedin.svg"><img src="./assets/theme-linkedin.svg" alt="LinkedIn"></picture></a> <a href="mailto:tanveersingg.dev@gmail.com"><picture><source media="(max-width: 650px)" srcset="./assets/mini-email.svg"><img src="./assets/theme-email.svg" alt="Email"></picture></a>
 
 ## About me
 
-I build backends in Go, Python and TypeScript. I’m studying computer science, graduating in 2027, and looking for backend or full-stack roles.
+I’m Tanveer, a software engineer from Gujarat, India. I work mostly on backends, and I like learning how things work by building them. That’s how I ended up writing an interpreter in Go for a language where you declare a variable with `trust_me_bro`.
 
-At **Vitraga Solutions**, I’m building a pipeline that groups different reports of the same story across 2,000+ RSS feeds and summarises them. I use Python, FastAPI and Kafka.
+At **Vitraga Solutions**, I’m working on a question that sounds simple until you have 2,000+ RSS feeds. When ten outlets report the same story, what should readers see? I built the pipeline that groups those reports, ranks the stories and summarises them.
 
-At **LawVriksh**, I worked on an AI document editor used by 1,000+ legal professionals. I cut average AI response time by 65% and deployment time by 80%.
+Previously, I built the backend for **LawVriksh**’s AI editor, used by 1,000+ legal professionals. Streaming the results of document analysis and fact checks cut average response time by 65%.
 
-Outside work, I wrote an interpreter for a language that uses internet slang and built the flight game in the banner above.
+I’m finishing my computer science degree in 2027 and looking for **backend or full-stack roles**.
 
 ## Featured projects
 
