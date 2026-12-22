@@ -1,4 +1,4 @@
-<h1><a href="https://low-sun-game.vercel.app/"><img src="./assets/low-sun-rounded.webp" alt="Tanveer Singh · Software Engineer — Play Low Sun" width="100%"></a></h1>
+<h1><a href="https://low-sun-game.vercel.app/"><img src="./assets/low-sun-flight.svg" alt="Tanveer Singh · Software Engineer — Play Low Sun" width="100%"></a></h1>
 
 <a href="https://low-sun-game.vercel.app/"><img align="right" src="./assets/play-sun.svg" alt="Play Low Sun"></a> <a href="https://tanveer-singh.vercel.app/"><picture><source media="(max-width: 650px)" srcset="./assets/mini-portfolio.svg"><img src="./assets/theme-portfolio.svg" alt="Portfolio"></picture></a> <a href="https://www.linkedin.com/in/tanveer-singg"><picture><source media="(max-width: 650px)" srcset="./assets/mini-linkedin.svg"><img src="./assets/theme-linkedin.svg" alt="LinkedIn"></picture></a> <a href="mailto:tanveersingg.dev@gmail.com"><picture><source media="(max-width: 650px)" srcset="./assets/mini-email.svg"><img src="./assets/theme-email.svg" alt="Email"></picture></a>
 
@@ -67,7 +67,7 @@ Fly a jet through oil paintings.
 
 | Project | What it does | Built with |
 |---|---|---|
-| [Blanket Run](https://github.com/Tanveer-rajpurohit/blanket-run) | Matches donated blankets with Delhi night shelters and prevents duplicate delivery claims. Built with a teammate for Winter Hacks 2026. [Live site](https://main.d2de9amcr7fd7b.amplifyapp.com) | TypeScript, Next.js, AWS Lambda, DynamoDB |
+| [Blanket Run](https://github.com/Tanveer-rajpurohit/blanket-run) | Matches donated blankets with Delhi night shelters and prevents duplicate delivery claims. Built with a teammate for Winter Hacks 2026. | TypeScript, Next.js, AWS Lambda, DynamoDB |
 | [Agent Skill](https://github.com/Tanveer-rajpurohit/agent-skill) | Sets up Claude Code, Codex and Antigravity with the same prompts, skills and tools from one script | Python |
 | [Celium Music](https://github.com/Tanveer-rajpurohit/Celium-music) | Music player for Android and desktop, no account needed | Kotlin, Compose Multiplatform |
 | [Veritas Agent](https://github.com/Tanveer-rajpurohit/veritas-agent) | Helps Indian lawyers draft a brief and check each claim against the evidence. Team project, in progress | FastAPI, Next.js, PostgreSQL |
