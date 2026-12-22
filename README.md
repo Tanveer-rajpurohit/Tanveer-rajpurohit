@@ -1,6 +1,6 @@
-<h1><a href="https://low-sun-game.vercel.app/"><img src="./assets/low-sun-03.webp" alt="Tanveer Singh · Software Engineer — Play Low Sun" width="100%"></a></h1>
+<h1><a href="https://low-sun-game.vercel.app/"><img src="./assets/low-sun-panorama.webp" alt="Tanveer Singh · Software Engineer — Play Low Sun" width="100%"></a></h1>
 
-<a href="https://tanveer-singh.vercel.app/"><img src="./assets/theme-portfolio.svg" height="40" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/tanveer-singg"><img src="./assets/theme-linkedin.svg" height="40" alt="LinkedIn"></a> <a href="mailto:tanveersingg.dev@gmail.com"><img src="./assets/theme-email.svg" height="40" alt="Email"></a> &nbsp; [Play Low Sun ↗](https://low-sun-game.vercel.app/)
+<a href="https://low-sun-game.vercel.app/"><img align="right" src="./assets/play-sun.svg" alt="Play Low Sun"></a> <a href="https://tanveer-singh.vercel.app/"><picture><source media="(max-width: 650px)" srcset="./assets/mini-portfolio.svg"><img src="./assets/theme-portfolio.svg" alt="Portfolio"></picture></a> <a href="https://www.linkedin.com/in/tanveer-singg"><picture><source media="(max-width: 650px)" srcset="./assets/mini-linkedin.svg"><img src="./assets/theme-linkedin.svg" alt="LinkedIn"></picture></a> <a href="mailto:tanveersingg.dev@gmail.com"><picture><source media="(max-width: 650px)" srcset="./assets/mini-email.svg"><img src="./assets/theme-email.svg" alt="Email"></picture></a>
 
 ## About me
 
@@ -14,69 +14,60 @@ Outside work, I wrote an interpreter for a language that uses internet slang and
 
 ## Featured projects
 
-<a href="https://github.com/Tanveer-rajpurohit/MerchantAgnet"><img align="left" src="./assets/project-merchantagent.svg" width="132" alt="MerchantAgent"></a>
-
-**[MerchantAgent ↗](https://github.com/Tanveer-rajpurohit/MerchantAgnet)**<br>
-Turns shop chats into payment requests, stock updates and replies. The merchant approves each campaign before it goes out.<br>
+<a href="https://github.com/Tanveer-rajpurohit/MerchantAgnet"><picture><source media="(max-width: 650px)" srcset="./assets/small-merchantagent.svg"><img align="left" src="./assets/feature-merchantagent.svg" alt="MerchantAgent"></picture></a> **MerchantAgent**<br>
+Take orders from chats.<br>
+Request payments and track stock.<br>
 <sub>Python · FastAPI · Next.js · PostgreSQL · Redis</sub><br>
-[Case study](https://tanveer-singh.vercel.app/work/merchantagent) · [Demo](https://youtu.be/6RGDx1qXZak)
-
-<br clear="left">
+[Source](https://github.com/Tanveer-rajpurohit/MerchantAgnet) · [Case study](https://tanveer-singh.vercel.app/work/merchantagent) · [Demo](https://youtu.be/6RGDx1qXZak)
 
 ---
 
-<a href="https://github.com/Tanveer-rajpurohit/brainrot-lang"><img align="left" src="./assets/project-brainrot.svg" width="132" alt="BrainRot Lang"></a>
-
-**[BrainRot Lang ↗](https://github.com/Tanveer-rajpurohit/brainrot-lang)**<br>
-An interpreted language with internet slang for keywords. I wrote the lexer, parser, interpreter, CLI and VS Code extension.<br>
-<sub>Go</sub><br>
-[Case study](https://tanveer-singh.vercel.app/work/brainrot-lang) · [Docs](https://brainrot-lang-web.vercel.app/) · [Sample program](./profile.brt)
-
-<br clear="left">
+<a href="https://github.com/Tanveer-rajpurohit/brainrot-lang"><picture><source media="(max-width: 650px)" srcset="./assets/small-brainrot.svg"><img align="left" src="./assets/feature-brainrot.svg" alt="BrainRot Lang"></picture></a> **BrainRot Lang**<br>
+Code in internet slang.<br>
+Run it with my Go interpreter.<br>
+<sub>Go · CLI · VS Code extension</sub><br>
+[Source](https://github.com/Tanveer-rajpurohit/brainrot-lang) · [Case study](https://tanveer-singh.vercel.app/work/brainrot-lang) · [Docs](https://brainrot-lang-web.vercel.app/) · [Sample](./profile.brt)
 
 ---
 
-<a href="https://github.com/Tanveer-rajpurohit/airix"><img align="left" src="./assets/project-airix.svg" width="132" alt="Airix"></a>
-
-**[Airix ↗](https://github.com/Tanveer-rajpurohit/airix)**<br>
-A browser-based 3D aircraft editor with AI model generation. Built with a team.<br>
+<a href="https://github.com/Tanveer-rajpurohit/airix"><picture><source media="(max-width: 650px)" srcset="./assets/small-airix.svg"><img align="left" src="./assets/feature-airix.svg" alt="Airix"></picture></a> **Airix**<br>
+Generate aircraft with AI.<br>
+Edit 3D models in your browser.<br>
 <sub>Go · gRPC · Three.js</sub><br>
-[Case study](https://tanveer-singh.vercel.app/work/airix) · [Demo](https://youtu.be/OMc1qfiW-vU)
-
-<br clear="left">
+[Source](https://github.com/Tanveer-rajpurohit/airix) · [Case study](https://tanveer-singh.vercel.app/work/airix) · [Demo](https://youtu.be/OMc1qfiW-vU)
 
 ---
 
-<a href="https://github.com/Tanveer-rajpurohit/CoNestify"><img align="left" src="./assets/project-conestify.svg" width="132" alt="CoNestify"></a>
-
-**[CoNestify ↗](https://github.com/Tanveer-rajpurohit/CoNestify)**<br>
-A team workspace for chat, shared documents, tasks and audio or video calls.<br>
+<a href="https://github.com/Tanveer-rajpurohit/CoNestify"><picture><source media="(max-width: 650px)" srcset="./assets/small-conestify.svg"><img align="left" src="./assets/feature-conestify.svg" alt="CoNestify"></picture></a> **CoNestify**<br>
+Chat and call your team.<br>
+Share docs and track tasks.<br>
 <sub>Next.js · TypeScript · Socket.IO · mediasoup · PostgreSQL</sub><br>
-[Case study](https://tanveer-singh.vercel.app/work/conestify)
-
-<br clear="left">
+[Source](https://github.com/Tanveer-rajpurohit/CoNestify) · [Case study](https://tanveer-singh.vercel.app/work/conestify)
 
 ---
 
-<a href="https://github.com/Tanveer-rajpurohit/blanket-run"><img align="left" src="./assets/project-blanket-run.svg" width="132" alt="Blanket Run"></a>
+<a href="https://github.com/Tanveer-rajpurohit/Undercover"><picture><source media="(max-width: 650px)" srcset="./assets/small-undercover.svg"><img align="left" src="./assets/feature-undercover.svg" alt="Undercover"></picture></a> **Undercover**<br>
+Describe a secret word.<br>
+Find the impostor by voting.<br>
+<sub>React · Node.js · Socket.IO · PostgreSQL</sub><br>
+[Source](https://github.com/Tanveer-rajpurohit/Undercover) · [Case study](https://tanveer-singh.vercel.app/work/undercover)
 
-**[Blanket Run ↗](https://github.com/Tanveer-rajpurohit/blanket-run)**<br>
-Matches donated blankets with Delhi night shelters. If two drivers claim a delivery at once, only one gets it. Built with a teammate for Winter Hacks 2026.<br>
-<sub>TypeScript · Next.js · AWS Lambda · DynamoDB</sub><br>
-[Live site](https://main.d2de9amcr7fd7b.amplifyapp.com)
+---
 
-<br clear="left">
+<a href="https://low-sun-game.vercel.app/"><picture><source media="(max-width: 760px)" srcset="./assets/low-sun-game.webp"><img align="left" src="./assets/game-wide.webp" alt="Low Sun gameplay over autumn hills"></picture></a>
 
-## Latest build: Low Sun
+**Low Sun**
 
-<a href="https://low-sun-game.vercel.app/"><img src="./assets/low-sun-game.webp" width="100%" alt="Low Sun: a jet shooting down an enemy over painted autumn hills at sunset"></a>
+Fly a jet through oil paintings.
+<br>Built with Three.js.
 
-A jet game set inside oil paintings. [Play it in your browser](https://low-sun-game.vercel.app/) or [read the code](https://github.com/Tanveer-rajpurohit/low-sun). Made with Three.js and Claude Code.
+[Play in browser](https://low-sun-game.vercel.app/) · [Source](https://github.com/Tanveer-rajpurohit/low-sun)<br clear="left">
 
 ## More projects
 
 | Project | What it does | Built with |
 |---|---|---|
+| [Blanket Run](https://github.com/Tanveer-rajpurohit/blanket-run) | Matches donated blankets with Delhi night shelters and prevents duplicate delivery claims. Built with a teammate for Winter Hacks 2026. [Live site](https://main.d2de9amcr7fd7b.amplifyapp.com) | TypeScript, Next.js, AWS Lambda, DynamoDB |
 | [Agent Skill](https://github.com/Tanveer-rajpurohit/agent-skill) | Sets up Claude Code, Codex and Antigravity with the same prompts, skills and tools from one script | Python |
 | [Celium Music](https://github.com/Tanveer-rajpurohit/Celium-music) | Music player for Android and desktop, no account needed | Kotlin, Compose Multiplatform |
 | [Veritas Agent](https://github.com/Tanveer-rajpurohit/veritas-agent) | Helps Indian lawyers draft a brief and check each claim against the evidence. Team project, in progress | FastAPI, Next.js, PostgreSQL |
@@ -88,7 +79,7 @@ A jet game set inside oil paintings. [Play it in your browser](https://low-sun-g
 | [TaxCopilot](https://github.com/orgs/TaxCopilot/repositories) | Turns a scanned tax notice into a draft reply. Team project. [Case study](https://tanveer-singh.vercel.app/work/taxcopilot), [demo](https://www.youtube.com/watch?v=bVA04cRus-o) | FastAPI, AWS, Next.js |
 | [VQE for H2](https://github.com/Tanveer-rajpurohit/vqe-h2-project) | Finds the lowest energy of a hydrogen molecule on a simulated quantum computer | Python |
 
-Older work: [Undercover](https://tanveer-singh.vercel.app/work/undercover), [EasyDraw](https://tanveer-singh.vercel.app/work/easy-draw), [CODEX](https://tanveer-singh.vercel.app/work/codex)
+Older work: [EasyDraw](https://tanveer-singh.vercel.app/work/easy-draw), [CODEX](https://tanveer-singh.vercel.app/work/codex)
 
 ## Tech stack
 
@@ -99,4 +90,4 @@ Older work: [Undercover](https://tanveer-singh.vercel.app/work/undercover), [Eas
 
 Also gRPC, WebSockets and WebRTC.
 
-<img src="./assets/low-sun-footer.webp" width="100%" alt="">
+<img src="./assets/autumn-ridge.webp" width="100%" alt="">
