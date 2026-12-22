@@ -1,15 +1,13 @@
 # Tanveer Singh
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/auto-hero-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="./assets/auto-hero-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/auto-hero-dark.svg">
-  <img src="./assets/auto-hero-light.svg" alt="A program written in BrainRot Lang. It prints: hi, I'm Tanveer Singh. I build backends in Go, Python, TypeScript. I'm open to work. let's talk" width="100%">
+  <source media="(max-width: 600px)" srcset="./assets/theme-hero-mobile.svg">
+  <img src="./assets/theme-hero.svg" alt="A program written in BrainRot Lang. It prints: hi, I'm Tanveer Singh. I build backends in Go, Python, TypeScript. I'm open to work. let's talk" width="100%">
 </picture>
 
 I wrote this intro in [BrainRot Lang](https://github.com/Tanveer-rajpurohit/brainrot-lang), a language I built in Go. You can run [profile.brt](./profile.brt) to see the output.
 
-<a href="https://tanveer-singh.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/auto-portfolio-dark.svg"><img src="./assets/auto-portfolio-light.svg" height="40" alt="Portfolio"></picture></a> <a href="https://www.linkedin.com/in/tanveer-singg"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/auto-linkedin-dark.svg"><img src="./assets/auto-linkedin-light.svg" height="40" alt="LinkedIn"></picture></a> <a href="mailto:tanveersingg.dev@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/auto-email-dark.svg"><img src="./assets/auto-email-light.svg" height="40" alt="Email"></picture></a>
+<a href="https://tanveer-singh.vercel.app/"><img src="./assets/theme-portfolio.svg" height="40" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/tanveer-singg"><img src="./assets/theme-linkedin.svg" height="40" alt="LinkedIn"></a> <a href="mailto:tanveersingg.dev@gmail.com"><img src="./assets/theme-email.svg" height="40" alt="Email"></a>
 
 ## About me
 
@@ -59,10 +57,8 @@ Older work: [Undercover](https://tanveer-singh.vercel.app/work/undercover), [Eas
 ## Tech stack
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/auto-stack-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="./assets/auto-stack-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/auto-stack-dark.svg">
-  <img src="./assets/auto-stack-light.svg" alt="Languages: Go, Python, TypeScript, JavaScript, C++. Backend: Node.js, Express, FastAPI, Django. Data: PostgreSQL, MongoDB, Redis, Kafka, Prisma. Frontend: React, Next.js, Three.js, Tailwind CSS. Infrastructure: Docker, Kubernetes, AWS, GitHub Actions, Jenkins, Argo CD">
+  <source media="(max-width: 600px)" srcset="./assets/theme-stack-mobile.svg">
+  <img src="./assets/theme-stack.svg" alt="Languages: Go, Python, TypeScript, JavaScript, C++. Backend: Node.js, Express, FastAPI, Django. Data: PostgreSQL, MongoDB, Redis, Kafka, Prisma. Frontend: React, Next.js, Three.js, Tailwind CSS. Infrastructure: Docker, Kubernetes, AWS, GitHub Actions, Jenkins, Argo CD">
 </picture>
 
 Also gRPC, WebSockets and WebRTC.
